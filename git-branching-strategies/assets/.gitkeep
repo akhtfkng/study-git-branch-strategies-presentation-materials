@@ -1,0 +1,9 @@
+# Assets Directory
+
+This directory contains visual diagrams and flowcharts for the Git branching strategies presentation.
+
+## Contents (to be implemented):
+- git-flow-diagram.md - Git Flow workflow diagram
+- github-flow-diagram.md - GitHub Flow workflow diagram  
+- gitlab-flow-diagram.md - GitLab Flow workflow diagram
+- decision-tree.md - Strategy selection decision tree

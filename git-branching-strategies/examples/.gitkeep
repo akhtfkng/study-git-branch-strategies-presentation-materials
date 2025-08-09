@@ -1,0 +1,8 @@
+# Examples Directory
+
+This directory contains practical command examples and best practices for Git branching strategies.
+
+## Contents (to be implemented):
+- git-flow-commands.md - Git Flow command examples
+- github-flow-commands.md - GitHub Flow command examples
+- best-practices.md - Best practices and troubleshooting guide
